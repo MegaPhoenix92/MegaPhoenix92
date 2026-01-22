@@ -6,7 +6,7 @@
 
 I lead **TROZLAN**, where we're pioneering:
 
-- **Multi-Agent Orchestration** — Coordinating AI agents (Claude, Codex, Gemini) to collaborate on complex tasks
+- **Multi-Agent Orchestration** — Coordinating AI agents (Claude, Codex, Gemini, xAI, TogetherAi) to collaborate on complex tasks
 - **MCP Infrastructure** — Model Context Protocol servers enabling seamless AI-tool integration
 - **Enterprise AI Solutions** — Production-grade systems for real-world business challenges
 
